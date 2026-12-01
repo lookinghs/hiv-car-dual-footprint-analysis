@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large raw data (document their source and checksum in README instead)
+data/lanl/HIV1_FLT_2025_env_PRO.fasta
+data/lanl/real_alignment.faa
+data/structural/2NY1.pdb
+outputs/real/clean_alignment.faa
+outputs/real/china_subset.faa
+
+# Temporary / editor files
+*.bak
+.DS_Store

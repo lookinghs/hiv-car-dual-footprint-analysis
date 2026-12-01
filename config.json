@@ -1,0 +1,193 @@
+{
+  "project": "HIV-1 CAR dual-epitope conservation and escape spectrum",
+  "version": "1.0",
+  "note": "All coordinates are HXB2 gp160 amino-acid numbering unless stated otherwise. Synthetic example data are for pipeline testing only.",
+  "car_binding_domains": {
+    "m36.4": {
+      "length_aa": 117,
+      "target": "CD4i / co-receptor binding site",
+      "source": "Mao Y et al., Cell Discov 2024;10:49, Supplemental Table S2, PDF p.11",
+      "sequence": "QVQLVQSGGGLVQPGGSLRLSCAASAFDFSDYEMSWVREAPGKGLEWIGEINDSGNTIYNPSLKSRVTISRDNSKNTLYLQMNTLRAEDTAIYYCAIYGGNSGGEYWGQGTLVTVSS",
+      "cdr3_candidate": "CAIYGGNSGGEY"
+    },
+    "mD1.22": {
+      "length_aa": 98,
+      "target": "CD4 binding site (CD4 D1 domain, A55V)",
+      "source": "Mao Y et al., Cell Discov 2024;10:49, Supplemental Table S2, PDF p.11",
+      "sequence": "KKVVYGKKGDTVELTCTASQKKNIQFHWKNSNQIKILGNQGSFLTGPSKLNDRVDSRRSLWDQGNFPLIIKNLKPEDSDTYICEVEDQKEEVQLVVVG",
+      "numbering_caveat": "A55V follows CD4 D1 domain numbering; do not read position 55 directly from the Table S2 string."
+    }
+  },
+  "subtypes": [
+    "B",
+    "C",
+    "CRF01_AE",
+    "CRF07_BC",
+    "CRF08_BC"
+  ],
+  "subtype_aliases": {
+    "01_AE": "CRF01_AE",
+    "01AE": "CRF01_AE",
+    "CRF01_AE": "CRF01_AE",
+    "07_BC": "CRF07_BC",
+    "07BC": "CRF07_BC",
+    "CRF07_BC": "CRF07_BC",
+    "08_BC": "CRF08_BC",
+    "08BC": "CRF08_BC",
+    "CRF08_BC": "CRF08_BC"
+  },
+  "reference_id_prefix": "HXB2_REF",
+  "header_format": ">SUBTYPE|ACCESSION|YEAR|COUNTRY|PATIENT_ID",
+  "epitopes": {
+    "m36.4": {
+      "key_sites": [
+        123,
+        124,
+        209,
+        297,
+        369,
+        370,
+        371,
+        372,
+        373,
+        382,
+        426,
+        427
+      ],
+      "minor_sites": [
+        369,
+        372,
+        373,
+        209,
+        297,
+        382
+      ],
+      "evidence": "Wan C et al., PLoS One 2013;8(5):e66638 (m36 critical residues)",
+      "window": [
+        115,
+        435
+      ]
+    },
+    "mD1.22": {
+      "key_sites": [
+        279,
+        280,
+        281,
+        282,
+        283,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        455,
+        456,
+        457,
+        458,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484
+      ],
+      "window": [
+        270,
+        495
+      ],
+      "evidence": "CD4 footprint approximation; replace with CATNAP contact set before formal analysis",
+      "is_approximation": true
+    }
+  },
+  "glycosylation": {
+    "motif": "N[^P][ST]",
+    "hotspot_sites": [
+      156,
+      160,
+      276,
+      332,
+      334
+    ],
+    "loop_windows": {
+      "V1": [
+        120,
+        155
+      ],
+      "V2": [
+        156,
+        196
+      ],
+      "V3": [
+        296,
+        335
+      ],
+      "V4": [
+        360,
+        400
+      ],
+      "V5": [
+        460,
+        480
+      ]
+    }
+  },
+  "qc": {
+    "min_length": 400,
+    "max_gap_fraction": 0.9,
+    "max_unknown_fraction": 0.05,
+    "allowed_aa": "ACDEFGHIKLMNPQRSTVWY-X",
+    "dedupe": true,
+    "one_sequence_per_patient": true
+  },
+  "escape_scoring": {
+    "epsilon": 0.001,
+    "weight_dms": 1.0,
+    "weight_ddg": 0.0,
+    "dms_cost_file": "data/real_dms_fitness.csv",
+    "ddg_file": "data/ddg_unavailable.csv",
+    "interpretation": "Exploratory genetic-accessibility rank only: higher score = rarer in nature and more costly in the LAI Env replication assay. Not a CAR-specific immune-escape phenotype; structural dG is unavailable and excluded."
+  },
+  "structural_templates": [
+    {
+      "pdb": "8GPI",
+      "subtype": "CRF01_AE",
+      "resolution_A": 3.0,
+      "note": "X18-8ANC195; remove 8ANC195 before docking"
+    },
+    {
+      "pdb": "8GPJ",
+      "subtype": "CRF07_BC",
+      "resolution_A": 3.5,
+      "note": "X16-8ANC195; remove 8ANC195 before docking"
+    },
+    {
+      "pdb": "5FYK",
+      "subtype": "B",
+      "resolution_A": null,
+      "note": "B-subtype Env trimer"
+    },
+    {
+      "pdb": "5UM8",
+      "subtype": "C",
+      "resolution_A": null,
+      "note": "C-subtype Env trimer"
+    },
+    {
+      "pdb": "2NY1",
+      "subtype": "B",
+      "resolution_A": 1.99,
+      "note": "X-ray structure of engineered gp120 core (I109C/T257S/S334A/S375W/Q428C) with CD4 and 17b; used only as a CD4/17b footprint proxy, not as a CAR-Env complex"
+    }
+  ]
+}

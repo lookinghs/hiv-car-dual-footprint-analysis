@@ -1,0 +1,6 @@
+subtype,n_sequences,mean_pngs_total,fraction_with_gain_near_epitope,fraction_with_loss_near_epitope,mean_gains_near_epitope,mean_losses_near_epitope,N276_present_rate,N332_or_N334_present_rate,mean_net_charge,mean_charge_V1,mean_charge_V2,mean_charge_V3,mean_charge_V4,mean_charge_V5
+B,2923,28.143,0.9997,1.0,7.209,8.073,0.9733,0.9494,14.381,-0.062,0.869,4.133,-2.745,-0.132
+C,1951,26.698,1.0,1.0,7.119,8.693,0.9231,0.8965,13.227,0.477,1.043,3.545,-1.955,-0.006
+CRF01_AE,753,26.319,1.0,1.0,7.197,9.324,0.9376,0.9456,13.324,0.033,1.256,2.996,-1.623,0.487
+CRF07_BC,168,27.595,1.0,1.0,7.506,8.274,0.9762,0.9464,13.369,0.464,1.577,3.56,-1.78,-0.565
+CRF08_BC,43,27.605,1.0,1.0,7.14,8.116,0.9535,0.9767,13.14,0.628,1.023,3.651,-1.674,-0.419

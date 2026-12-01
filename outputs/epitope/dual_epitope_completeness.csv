@@ -1,0 +1,6 @@
+subtype,n_sequences,both_epitopes_complete,dual_completeness_rate
+B,6,0,0.0
+C,6,0,0.0
+CRF01_AE,6,0,0.0
+CRF07_BC,6,0,0.0
+CRF08_BC,6,0,0.0

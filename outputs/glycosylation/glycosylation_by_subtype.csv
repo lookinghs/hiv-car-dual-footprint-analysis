@@ -1,0 +1,6 @@
+subtype,n_sequences,mean_pngs_total,fraction_with_gain_near_epitope,fraction_with_loss_near_epitope,mean_net_charge,mean_charge_V1,mean_charge_V2,mean_charge_V3,mean_charge_V4,mean_charge_V5
+B,6,4.833,0.3333,0.5,-7.667,2.667,-0.833,-1.833,-3.833,-1.0
+C,6,3.833,0.0,0.8333,-7.333,3.0,0.0,-2.667,-4.167,-1.0
+CRF01_AE,6,4.667,0.8333,0.8333,-5.833,3.167,-0.833,-2.0,-2.5,-0.667
+CRF07_BC,6,4.667,0.6667,0.8333,-6.167,2.667,-0.5,-2.167,-2.5,-1.833
+CRF08_BC,6,3.833,0.1667,1.0,-5.333,2.167,-0.833,-1.333,-2.833,-0.5
