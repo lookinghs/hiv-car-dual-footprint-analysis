@@ -13,7 +13,7 @@
 | Primary | LANL manually curated / filtered gp160 protein alignment (2025 Web/Filtered ENV) | Entropy, coverage, glycosylation, consensus sequence | https://www.hiv.lanl.gov/content/sequence/NEWALIGN/align.html |
 | Supplementary | GenBank (E-utilities) | Additional Chinese isolates, year and province coverage | `scripts/01_fetch_genbank.py` |
 | Structural templates | PDB 8GPI / 8GPJ / 5FYK / 5UM8 / 2NY1 | Subtype Env and CD4 D1 modelling | RCSB PDB |
-| Functional evidence | CATNAP IC50/IC80, deep mutational scanning (DMS) fitness data | Escape-cost calibration | https://catnap.lanl.gov/ |
+| Functional evidence | Deep mutational scanning (DMS) fitness data from Haddox et al. 2016, Supplementary Table S11 (`data/ppat.1006114.s011.txt`) | Escape-cost calibration | DOI 10.1371/journal.ppat.1006114 |
 
 Common LANL tools (all reachable from `https://www.hiv.lanl.gov/content/index`): Sequence Search, Sequence Locator, Gene Cutter, Hypermut, RIP/jpHMM, ElimDupes, Analyze Align, Entropy, N-Glycosite, VESPA, Glycan Shield Mapping, Variable Region Characteristics.
 
