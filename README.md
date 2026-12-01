@@ -40,7 +40,7 @@ scripts/
   run_all.sh                   one-command run on synthetic example data
   run_real.sh                  end-to-end run on real data
 data/                          synthetic test data + metadata (large raw alignments are not shipped)
-outputs/                       all results, including outputs/real/ and figures/
+outputs/                       all result tables (figures regenerated here by 09_make_figures.py)
 manuscript_en/figures/         figure files used in the manuscript
 ```
 
@@ -120,7 +120,7 @@ With the input alignment in place, run `scripts/run_real.sh` for the full pipeli
 - LANL 2025 filtered ENV protein alignment: `data/lanl/HIV1_FLT_2025_env_PRO.fasta` (8,442 sequences; accessed 2026-11-27; download required, see above)
 - Converted data: `data/lanl/real_alignment.faa` (5,846 sequences) and `dataset_metadata.csv`
 - After QC: `outputs/real/clean_alignment.faa` (5,838 sequences), `outputs/real/qc_report.csv`
-- Main results: `outputs/real/epitope/`, `outputs/real/glycosylation/`, `outputs/real/escape/`, `outputs/real/structural/`, `outputs/real/figures/`
+- Main results: `outputs/real/epitope/`, `outputs/real/glycosylation/`, `outputs/real/escape/`, `outputs/real/structural/`
 - Manuscript figures: `manuscript_en/figures/fig1_entropy.svg`, `fig2_coverage.svg`, `fig3_glycosylation.svg`, `fig4_escape.svg`
 
 Difference between the real run and the synthetic example: in `config.json`, `dms_cost_file` points to `data/real_dms_fitness.csv`, while `ddg_file` points to a non-existent file and therefore contributes no structural ΔΔG. The synthetic `data/dms_fitness.csv` and `data/ddg_table.csv` remain solely for flow validation by `run_all.sh`; `run_all.sh` first generates `data/example_alignment.faa` with `scripts/make_example_data.py`.
