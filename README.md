@@ -104,7 +104,6 @@ MAGW...（与其他序列等长，gaps 用 - 表示）
 - 转换后数据：`data/lanl/real_alignment.faa`（5,846 条）与 `dataset_metadata.csv`
 - 质控后：`outputs/real/clean_alignment.faa`（5,838 条）、`outputs/real/qc_report.csv`
 - 主要结果：`outputs/real/epitope/`、`outputs/real/glycosylation/`、`outputs/real/escape/`、`outputs/real/structural/`、`outputs/real/figures/`
-- 论文稿件：`论文_真实数据分析.md`
 
 新增脚本：
 
