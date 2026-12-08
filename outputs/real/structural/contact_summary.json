@@ -52,7 +52,7 @@
     434,
     437
   ],
-  "overlap_with_configured_mD1.22_key_sites": [
+  "CD4_D1_contact_overlap_with_mD1.22_key_sites": [
     279,
     280,
     281,
@@ -73,6 +73,13 @@
     475,
     477
   ],
-  "overlap_with_configured_m36.4_key_sites": [],
+  "CD4_D1_contact_overlap_with_m36.4_key_sites": [
+    124,
+    370,
+    371,
+    426,
+    427
+  ],
+  "CD4i_17b_contact_overlap_with_m36.4_key_sites": [],
   "caveat": "CD4 D1 and 17b footprints are proxies; the CAR domains mD1.22 and m36.4 were not co-crystallized in 2NY1."
 }

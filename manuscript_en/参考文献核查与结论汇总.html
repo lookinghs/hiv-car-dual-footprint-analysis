@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html><head><meta charset='utf-8'><style>
+@page { size: A4; margin: 2.5cm 2.5cm 2.5cm 2.5cm; }
+body { font-family: "SimSun", "宋体", "Songti SC", serif; font-size: 12pt;
+       line-height: 2.0; color: #000; }
+p { margin: 0 0 10pt 0; line-height: 2.0; text-align: justify; }
+h1 { font-family: "SimHei", "黑体", "Heiti SC", sans-serif; font-size: 16pt;
+     font-weight: bold; line-height: 1.5; text-align: left; margin: 0 0 16pt 0; }
+h2 { font-family: "SimHei", "黑体", "Heiti SC", sans-serif; font-size: 14pt;
+     font-weight: bold; line-height: 1.5; margin: 18pt 0 8pt 0; }
+h3 { font-family: "SimHei", "黑体", "Heiti SC", sans-serif; font-size: 12pt;
+     font-weight: bold; line-height: 1.5; margin: 12pt 0 6pt 0; }
+table { border-collapse: collapse; width: 100%; margin: 8pt 0 8pt 0; }
+th, td { border: 1px solid #000; padding: 4pt 5pt; font-size: 10.5pt;
+         line-height: 1.3; vertical-align: top; text-align: left; }
+th { font-weight: bold; font-family: "SimHei", "黑体", sans-serif; }
+.tbl-cap { font-family: "SimHei", "黑体", sans-serif; font-weight: bold;
+           margin: 10pt 0 4pt 0; }
+.fig-cap { font-family: "SimHei", "黑体", sans-serif; font-weight: bold;
+           margin: 10pt 0 2pt 0; }
+.ref { margin: 0 0 4pt 0; font-size: 10.5pt; line-height: 1.5; }
+.center { text-align: center; }
+</style></head><body>
+<h1>参考文献真实性核查与结论汇总</h1>
+<p><strong>适用稿件</strong>：Virology Journal 投稿稿（英文）、其中文译稿及英文工作稿</p>
+<p><strong>核查日期</strong>：2026 年 12 月 8 日（新增背景段 7 篇文献并全表重排）</p>
+<p><strong>核查方法</strong>：PubMed E-utilities（精确标题检索 + 作者/关键词回退检索）、Crossref 元数据接口、RCSB PDB 官方条目、Zenodo 记录 API、Springer/Virology Journal 投稿指南。</p>
+<h2>一、总体结论</h2>
+<p class="ref">1. <strong>21 篇期刊论文全部真实存在</strong>，均能在 PubMed 检索到对应 PMID 与 DOI，无虚构或无法核实的文献。本次为新增背景段补入 7 篇（新 [1]–[7]），全部经 PubMed 摘要逐篇核对与论断匹配。</p>
+<p class="ref">2. <strong>3 项非 PubMed 资源</strong>（LANL HIV 序列数据库、RCSB PDB 2NY1、Zenodo v2 数据集）均经官方站点/API 核实：页面可访问、元数据与稿件引用一致。</p>
+<p class="ref">3. 三份稿件（英文投稿稿、中文稿、英文工作稿）的正文引用均已按<strong>首次出现顺序</strong>重排，首次出现序列严格为 1→24（连续无跳号）；文末 24 条与之一一对应。</p>
+<p class="ref">4. 文末 24 条文献按 Virology Journal / BMC 规范统一格式：作者 ≤6 位全列、&gt;6 位列前 6 位加 &quot;et al.&quot;；期刊缩写遵循 Index Medicus/MEDLINE；DOI 以完整 <code>https://doi.org/...</code> 链接给出；网页/数据库资源按期刊示例格式（名称. URL. Accessed 日期.）列出。</p>
+<h2>二、编号变动对照</h2>
+<table>
+<tr><th>现编号</th><th>上一版编号</th><th>说明</th><th>现编号</th><th>上一版编号</th><th>说明</th></tr>
+<tr><td>1</td><td>—</td><td>新增（背景段）</td><td>13</td><td>6</td><td>原编号 +7</td></tr>
+<tr><td>2</td><td>—</td><td>新增（背景段）</td><td>14</td><td>7</td><td>原编号 +7</td></tr>
+<tr><td>3</td><td>—</td><td>新增（背景段）</td><td>15</td><td>8</td><td>原编号 +7</td></tr>
+<tr><td>4</td><td>—</td><td>新增（背景段）</td><td>16</td><td>9</td><td>原编号 +7</td></tr>
+<tr><td>5</td><td>—</td><td>新增（背景段）</td><td>17</td><td>10</td><td>原编号 +7</td></tr>
+<tr><td>6</td><td>—</td><td>新增（背景段）</td><td>18</td><td>11</td><td>原编号 +7</td></tr>
+<tr><td>7</td><td>—</td><td>新增（背景段）</td><td>19</td><td>12</td><td>原编号 +7</td></tr>
+<tr><td>8</td><td>1</td><td>原编号 +7</td><td>20</td><td>13</td><td>原编号 +7</td></tr>
+<tr><td>9</td><td>2</td><td>原编号 +7</td><td>21</td><td>14</td><td>原编号 +7</td></tr>
+<tr><td>10</td><td>3</td><td>原编号 +7</td><td>22</td><td>15</td><td>原编号 +7</td></tr>
+<tr><td>11</td><td>4</td><td>原编号 +7</td><td>23</td><td>16</td><td>原编号 +7</td></tr>
+<tr><td>12</td><td>5</td><td>原编号 +7</td><td>24</td><td>17</td><td>原编号 +7</td></tr>
+</table>
+<h2>三、逐篇核查结果与结论</h2>
+<p>&gt; &quot;结论&quot;一栏为根据 PubMed 摘要原文提炼的核心结论，非本文作者观点。非 PubMed 资源注明核验依据。</p>
+<table>
+<tr><th>编号</th><th>文献与 PMID</th><th>PubMed 链接</th><th>结论（据论文摘要）</th></tr>
+<tr><td>1</td><td>Finzi D, et al. Identification of a reservoir for HIV-1 in patients on highly active antiretroviral therapy. Science. 1997;278(5341):1295–1300. <strong>PMID 9360927</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/9360927/</td><td>22 例长期 HAART 患者中，静息 CD4 T 细胞可常规分离出复制 competent 病毒（0.2–16.4/10⁶ 细胞），其频率不随治疗时间下降；支持&quot;静息记忆 CD4 T 细胞构成长期潜伏储存库、ART 不能清除&quot;这一论断。</td></tr>
+<tr><td>2</td><td>Li S, et al. Targeting the HIV reservoir: chimeric antigen receptor therapy for HIV cure. Chin Med J (Engl). 2023;136(22):2658–2667. <strong>PMID 37927030</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/37927030/</td><td>综述指出 ART 可把血浆病毒载量降至测不出，但因病毒整合入宿主基因组形成储存库而无法根除；CAR 疗法（CAR-T/NK/HSC）被视为实现功能性治愈的有前景策略，并总结 CAR 设计、临床应用与挑战。</td></tr>
+<tr><td>3</td><td>Pannus P, et al. Rapid viral rebound after analytical treatment interruption in patients with very small HIV reservoir and minimal on-going viral transcription. J Int AIDS Soc. 2020;23(2):e25453. <strong>PMID 32107887</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/32107887/</td><td>16 例储存库极小且病毒转录极低的参与者停药后，全部在 2–8 周内出现快速病毒反弹；直接支持&quot;停药即反弹、储存库难以靠 ART 清除&quot;的论断。</td></tr>
+<tr><td>4</td><td>Deeks SG, et al. The end of AIDS: HIV infection as a chronic disease. Lancet. 2013;382(9903):1525–1533. <strong>PMID 24152939</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/24152939/</td><td>ART 使艾滋病转为需终身管理的慢性病；免疫未完全恢复，心血管病、肿瘤等炎症相关并发症上升，数十年药物的累积毒性可致代谢紊乱与终末器官损伤，因而全球转向治愈研究。</td></tr>
+<tr><td>5</td><td>De Bellis A, et al. Model-based evaluation of the impact of a potential HIV cure on HIV transmission dynamics. Nat Commun. 2025;16(1):3527. <strong>PMID 40263248</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/40263248/</td><td>数学模型显示：持续缓解（不反弹）或根除病毒可减少新发感染；但若缓解短暂且反弹未被监测，反而可能增加新发感染——支持本文&quot;功能性治愈=停药后长期不反弹&quot;可降低传播风险的表述，同时提示反弹监测的重要性。</td></tr>
+<tr><td>6</td><td>Liu B, et al. Chimeric antigen receptor T cells guided by the single-chain Fv of a broadly neutralizing antibody ... J Virol. 2016;90(21):9712–9724. <strong>PMID 27535056</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/27535056/</td><td>将广谱中和抗体 VRC01 的 scFv 接至第三代 CAR，构建的 VC-CAR-T 可裂解 Env 阳性细胞、抑制体外病毒反弹，并清除ART抑制患者中经潜伏逆转剂激活的感染 CD4 T 细胞；支持&quot;bNAb 来源 Env 结合域的 CAR 可定向清除潜伏感染细胞&quot;。</td></tr>
+<tr><td>7</td><td>Alfageme-Abello O, et al. Chimeric antigen receptor T-cell therapy for HIV cure. Curr Opin HIV AIDS. 2021;16(2):88–97. <strong>PMID 33560017</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/33560017/</td><td>综述明确抗 HIV CAR 的胞外识别域由 CD4 胞外域或广谱中和抗体的 VH/VL 片段构成，靶向 gp120/gp41；多特异性、信号域改造及抵抗 HIV 感染是主要方向，控制储存库且不脱靶是成功关键。</td></tr>
+<tr><td>8</td><td>Li X, et al. Nationwide trends in molecular epidemiology of HIV-1 in China. AIDS Res Hum Retroviruses. 2016;32(9):851–859. <strong>PMID 27080587</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/27080587/</td><td>汇总 1981–2015 年 260 项研究的省份/风险组加权分析显示，中国 HIV-1 亚型分布随时间急剧变化；2007 年后 CRF01_AE 成为全国首位（42.5%），其次 CRF07_BC（28.9%）、B&#x27;/B（10.9%）、CRF08_BC（10.0%）、C（2.8%），新型 CRF 与 URF 不断出现。</td></tr>
+<tr><td>9</td><td>Xie B, et al. Geographical and temporal trends of HIV-1 subtypes and drug resistance in China. J Gen Virol. 2026;107(2). <strong>PMID 41627869</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/41627869/</td><td>分析 2003–2024 年 81,563 例中国 HIV-1 序列：CRF01_AE 占 43.9% 居首，CRF07_BC 19.0%、B 12.3%、C 8.4%、CRF08_BC 4.9%，省份间差异显著；部分省份 NNRTI 传播性耐药升高。</td></tr>
+<tr><td>10</td><td>Niu J, et al. Structures and immune recognition of Env trimers from two Asia prevalent HIV-1 CRFs. Nat Commun. 2023;14(1):4676. <strong>PMID 37542068</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/37542068/</td><td>解析 CRF01_AE 与 CRF07_BC Env 三聚体 3.0/3.5 Å 冷冻电镜结构；CRF01_AE V1 区结构特征与对某些广谱中和抗体的耐药相关；F6 抗体识别跨 gp120-gp41 表位并通过变构削弱三聚体包装。</td></tr>
+<tr><td>11</td><td>Wang L, et al. Neutralization sensitivity of HIV-1 CRF07_BC from an untreated patient. Front Cell Infect Microbiol. 2022;12:862754. <strong>PMID 35372102</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/35372102/</td><td>对一名 CRF07_BC 长期非进展者 2016–2020 年 59 条 Env 序列分析：V1/V5 区 PNGS 随时间显著增加；后期假病毒对 10E8、VRC01 等敏感性下降。</td></tr>
+<tr><td>12</td><td>Li QH, et al. Critical amino acid residues and PNGS contribute to CRF01_AE pathogenesis in Northeast China. AIDS. 2019;33(9):1431–1439. <strong>PMID 30889014</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/30889014/</td><td>中国东北 CRF01_AE 成为主要基因型且疾病进展更快；V3/V4 区特定氨基酸、PNGS 数量及 V4 长度与 CD4&lt;200 cells/µl 相关，并与 X4/R5X4 辅助受体使用相关。</td></tr>
+<tr><td>13</td><td>Mao Y, et al. Efficacy and safety of M10 CAR-T cells in HIV-1-infected patients. Cell Discov. 2024;10:49. <strong>PMID 38740803</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/38740803/</td><td>18 例 HIV-1 感染者接受两剂异体 M10 CAR-T（联合西达本胺）：74.3% 输注显著抑制病毒反弹，病毒载量平均下降 67.1%；10 例细胞相关 HIV-1 RNA 持续下降，未见显著治疗相关不良事件。其 Supplementary Table S2 为本文 CAR 模块身份依据。</td></tr>
+<tr><td>14</td><td>Chen W, et al. Bispecific multivalent HIV-1 inhibitors based on single human CD4 and antibody domains. J Virol. 2014;88(2):1125–1139. <strong>PMID 24198429</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/24198429/</td><td>构建工程化单域 sCD4（mD1.22）与 CD4 诱导型抗体域（m36.4）的双特异多价融合蛋白，中和全部受试分离株，效力分别约为 VRC01、T20、CD4-Ig 的 10、50、200 倍。</td></tr>
+<tr><td>15</td><td>Los Alamos HIV Sequence Database. 2025 filtered ENV protein alignment.</td><td>https://www.hiv.lanl.gov/</td><td>非 PubMed 资源。官方站点可访问；本文所用 <code>HIV1_FLT_2025_env_PRO.fasta</code>（8,442 条、1,916 列、HXB2 gp160 编号）于 2026-11-27 下载，本地时间戳与 README 记录一致。</td></tr>
+<tr><td>16</td><td>RCSB Protein Data Bank. PDB entry 2NY1.</td><td>https://www.rcsb.org/structure/2NY1</td><td>非 PubMed 资源。RCSB 官方页面核实：X 射线衍射、1.99 Å、工程化 gp120 核心（I109C/T257S/S334A/S375W/Q428C）与 CD4 及 17b Fab 复合物；原始文献 Zhou T, et al. Nature. 2007;445:732–737（<strong>PMID 17301785</strong>）。</td></tr>
+<tr><td>17</td><td>Haddox HK, et al. Experimental estimation of all amino-acid mutations to HIV Env. PLoS Pathog. 2016;12(12):e1006114. <strong>PMID 27959955</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/27959955/</td><td>深度突变扫描测定 Env 全部氨基酸突变对细胞培养复制的影响：多数突变受纯化选择，少数位点耐受可增强复制；氨基酸偏好与天然序列频率总体相关，但表面暴露位点一致性较低。本文 DMS 取自 Supplementary Table S11。</td></tr>
+<tr><td>18</td><td>Wan C, et al. Epitope mapping of M36. PLoS One. 2013;8(6):e66638. <strong>PMID 23776690</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/23776690/</td><td>通过模拟肽亲和筛选、同源建模与定点突变，将 m36 表位定位为六个关键 gp120 残基：T123/P124、E370/I371、M426/W427；解释其广谱抑制活性。本文 m36.4 病毒侧关键位点据此定义。</td></tr>
+<tr><td>19</td><td>Bai H, et al. Breadth of HIV-1 neutralizing antibodies depends on conservation of key sites. PLoS Comput Biol. 2019;15(6):e1007056. <strong>PMID 31170145</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/31170145/</td><td>中和广度取决于抗体-Env 相互作用关键位点的保守性（ρ=-0.70，校正 p=5.0×10⁻⁵），而非整个表位的保守性；为本文&quot;逐位点而非整表位&quot;评价提供直接依据。</td></tr>
+<tr><td>20</td><td>Murphy T, et al. Dual role of glycosylation in resistance to CD4bs bNAbs. J Virol. 2026;100(5):e02093-25. <strong>PMID 41930967</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/41930967/</td><td>VRC01 浓度递增的体外逃逸实验中，Env 246.F3 于第 42 天完全耐药，原因是 N276D 丢失糖基化位点；该突变效应取决于 Env 背景、bNAb 种类及糖基化复杂度。</td></tr>
+<tr><td>21</td><td>Romero EV, et al. Recurrent mutations drive rapid HIV escape from two bNAbs in vivo. Proc Natl Acad Sci U S A. 2026;123(16):e2524021123. <strong>PMID 41980093</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/41980093/</td><td>20 个 B 亚型宿主体内 10-1074 与 3BNC117 单药治疗纵向深度测序：10-1074 逃逸路径有限但反复出现；3BNC117 逃逸呈遗传背景特异性但仍可重复出现。</td></tr>
+<tr><td>22</td><td>Stabell AC, et al. Diverse paths to bNAb escape among HIV-1 strains. Nat Microbiol. 2026;11(6):1573–1584. <strong>PMID 42115740</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/42115740/</td><td>15 个原代分离株 7,776 次平行筛选显示 3BNC117/10-1074 耐药突变株间差异大；12/15 分离株单个氨基酸改变即可使 IC80&gt;10 µg/mL。</td></tr>
+<tr><td>23</td><td>Yoon H, et al. CATNAP: a tool to compile, analyze and tally neutralizing antibody panels. Nucleic Acids Res. 2015;43(W1):W213–W219. <strong>PMID 26044712</strong></td><td>https://pubmed.ncbi.nlm.nih.gov/26044712/</td><td>介绍 LANL 的 CATNAP 服务器：整合中和效价与病毒序列，可按 Env 位点检索、统计氨基酸与 N-糖基化基序并执行 Fisher 检验。本文据此建议以实测接触位点替换近似 CD4 足迹集。</td></tr>
+<tr><td>24</td><td>Liu X, et al. Cleaned gp160 alignment and per-sequence accession list. Zenodo. 2026.</td><td>https://doi.org/10.5281/zenodo.24738206</td><td>非 PubMed 资源。Zenodo v2 记录（2026-12-02 发布）可解析，含 <code>data_archive_for_zenodo.tar.gz</code>（1.8 MB）；本地包 MD5 与记录完全一致。</td></tr>
+</table>
+<h2>四、新增 7 篇文献与选中段落论断的对应关系</h2>
+<table>
+<tr><th>选中段落论断</th><th>支撑文献</th></tr>
+<tr><td>病毒整合入静息记忆 CD4 T 细胞、形成长期潜伏储存库</td><td>[1] Finzi 1997；[2] Li 2023</td></tr>
+<tr><td>ART 抑制病毒至测不出但不能清除，停药后反弹</td><td>[2] Li 2023；[3] Pannus 2020</td></tr>
+<tr><td>清除/控制储存库是功能性治愈关键；摆脱终身服药、减少长期毒性</td><td>[2] Li 2023；[4] Deeks 2013</td></tr>
+<tr><td>降低传播风险</td><td>[5] De Bellis 2025（模型：持续缓解/根除可减少新发感染；短暂缓解且反弹未监测则可能增加感染）</td></tr>
+<tr><td>CAR-T 定向清除携带病毒细胞，弥补抗体难以触及潜伏细胞</td><td>[2] Li 2023；[6] Liu 2016</td></tr>
+<tr><td>CAR 能否识别流行株 Env 靶点决定成败</td><td>[2] Li 2023；[6] Liu 2016</td></tr>
+<tr><td>Env 结合域源自广谱中和抗体或 CD4 模拟分子</td><td>[7] Alfageme-Abello 2021</td></tr>
+</table>
+<h2>五、格式规范化明细</h2>
+<p class="ref">1. <strong>编号顺序</strong>：三份稿件正文引用按首次出现重新编号，序列严格为 1→24；文末 24 条同步重排，映射见第二节。</p>
+<p class="ref">2. <strong>作者列表</strong>：≤6 位全列，&gt;6 位列前 6 位加 &quot;et al.&quot;（如 [1] Finzi D, Hermankova M, Pierson T, Carruth LM, Buck C, Chaisson RE, et al.）。</p>
+<p class="ref">3. <strong>期刊缩写</strong>：按 Index Medicus/MEDLINE（<code>Proc Natl Acad Sci USA</code> → <code>Proc Natl Acad Sci U S A</code>）；新增文献的 Science、Lancet、Nat Commun、J Int AIDS Soc、Chin Med J (Engl)、J Virol、Curr Opin HIV AIDS 均与 PubMed 显示一致。</p>
+<p class="ref">4. <strong>DOI</strong>：21 篇期刊论文与 Zenodo 数据集均以完整 <code>https://doi.org/...</code> 链接给出。</p>
+<p class="ref">5. <strong>网页资源</strong>：按期刊指南示例&quot;名称. URL. Accessed 27 November 2026.&quot;列出；PDB 条目补全工程化突变信息。</p>
+<h2>六、投稿提示</h2>
+<p>- 期刊要求 cover letter 中列出全部作者 ORCID；目前 ORCID 与通讯作者邮箱仍为占位符。</p>
+<p>- 现 [16]（PDB 2NY1）为数据库条目，若编辑要求以原始论文著录，可替换为：Zhou T, Xu L, Dey B, et al. Structural definition of a conserved neutralization epitope on HIV-1 gp120. Nature. 2007;445:732–737. https://doi.org/10.1038/nature05580（PMID 17301785）。</p>
+<p>- 现 [5] 的结论含条件性：只有&quot;持续缓解/根除&quot;才被模型预测降低传播；正文已将其限定为&quot;停药后长期不反弹&quot;的功能性治愈，与该条件一致。</p>
+</body></html>

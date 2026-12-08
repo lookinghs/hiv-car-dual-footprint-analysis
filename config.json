@@ -151,6 +151,7 @@
     "one_sequence_per_patient": true
   },
   "escape_scoring": {
+    "_epsilon_note": "epsilon=0.001 is the frequency-term pseudocount used by script 05_escape_score.py (-log10(freq+epsilon)). It is DISTINCT from the DMS cost pseudocount epsilon_DMS=1e-6 used by script 08_prepare_dms.py. Do not conflate the two.",
     "epsilon": 0.001,
     "weight_dms": 1.0,
     "weight_ddg": 0.0,

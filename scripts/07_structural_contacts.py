@@ -93,23 +93,32 @@ def main() -> None:
 
     cd4_set = {r["hxb2_position"] for r in rows if r["CD4_D1_contact"]}
     cd4i_set = {r["hxb2_position"] for r in rows if r["CD4i_17b_contact"]}
-    overlap_cd4 = sorted(cd4_set & set(cfg["epitopes"]["mD1.22"]["key_sites"]))
-    overlap_cd4i = sorted(cd4i_set & set(cfg["epitopes"]["m36.4"]["key_sites"]))
+    m36_sites = set(cfg["epitopes"]["m36.4"]["key_sites"])
+    # Two distinct overlaps must be reported separately:
+    #  - CD4 D1 contacts that cover configured m36.4 sites (proxy for the
+    #    CD4-induced surface supporting the m36.4 core).
+    #  - 17b Fab contacts that cover configured m36.4 sites (the cognate
+    #    CD4i structural proxy, which does NOT overlap the m36.4 core).
+    overlap_cd4_mD122 = sorted(cd4_set & set(cfg["epitopes"]["mD1.22"]["key_sites"]))
+    overlap_cd4_m36 = sorted(cd4_set & m36_sites)
+    overlap_17b_m36 = sorted(cd4i_set & m36_sites)
     summary = {
         "pdb": "2NY1",
         "cutoff_A": args.cutoff,
         "gp120_residues_observed": len(rows),
         "CD4_D1_contact_residues": sorted(cd4_set),
         "CD4i_17b_contact_residues": sorted(cd4i_set),
-        "overlap_with_configured_mD1.22_key_sites": overlap_cd4,
-        "overlap_with_configured_m36.4_key_sites": overlap_cd4i,
+        "CD4_D1_contact_overlap_with_mD1.22_key_sites": overlap_cd4_mD122,
+        "CD4_D1_contact_overlap_with_m36.4_key_sites": overlap_cd4_m36,
+        "CD4i_17b_contact_overlap_with_m36.4_key_sites": overlap_17b_m36,
         "caveat": "CD4 D1 and 17b footprints are proxies; the CAR domains mD1.22 and m36.4 were not co-crystallized in 2NY1.",
     }
     with open(os.path.join(outdir, "contact_summary.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=2)
 
     print(f"CD4 D1 contacts: {len(cd4_set)} residues; 17b contacts: {len(cd4i_set)} residues")
-    print(f"overlap mD1.22={overlap_cd4}; overlap m36.4={overlap_cd4i}")
+    print(f"CD4 overlap mD1.22={overlap_cd4_mD122}; CD4 overlap m36.4={overlap_cd4_m36}")
+    print(f"17b overlap m36.4={overlap_17b_m36}")
     print(f"outputs -> {outdir}")
 
 
