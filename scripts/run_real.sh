@@ -34,7 +34,16 @@ mkdir -p "$OUT"
 # 7) Structural contact proxies from PDB 2NY1
 "$PY" "$HERE/07_structural_contacts.py" --outdir "$OUT/structural"
 
-# 8) Figures
+# 8) Figures (exploratory)
 "$PY" "$HERE/09_make_figures.py"
+
+# 9) China-origin subset and threshold/sensitivity tables
+"$PY" "$HERE/10_sensitivity.py"
+
+# 10) Entropy summary
+"$PY" "$HERE/11_entropy_summary.py"
+
+# 11) Submission figures (figures 1-4 used in the manuscript)
+"$PY" "$HERE/12_make_submission_figures.py"
 
 echo "REAL_PIPELINE_OK -> $OUT"
