@@ -142,14 +142,14 @@ DMS pseudocount sensitivity: rerunning `08_prepare_dms.py --epsilon 1e-4/1e-8` a
 
 If you use the scripts, result tables or figures in this repository, please cite the archived code release:
 
-> Liu X. (2026). HIV CAR dual-epitope conservation and escape analysis, v1.0. Zenodo. https://doi.org/10.5281/zenodo.24711015
+> Liu X, Ruan G, Cong Y, Wang H. (2026). HIV CAR dual-footprint analysis: submission-ready code, data and figures (v2.0). Zenodo. https://doi.org/10.5281/zenodo.24961506
 
 If you use the cleaned alignment or per-sequence accession list, please also cite the version-2 data archive:
 
 > Liu X, Ruan G, Cong Y, Wang H. (2026). Cleaned gp160 alignment and per-sequence accession list for a dual-target HIV-1 CAR cross-subtype in-silico analysis. Zenodo. https://doi.org/10.5281/zenodo.24738206
 
-The original code archive (Zenodo v1) corresponds to tag `v1.0` (commit `bbdb1fea44406778f190f645f9a92beb9aff4421`), and the v2 record is a new version of that deposition containing the data archive. The current submission-ready snapshot, which includes the corrected structural-contact outputs, the figure-generation script and the formatted manuscripts, corresponds to commit `254504e7408f6b2124af205a1771756c54d4632e` (tag `v2.0`). Once the associated manuscript is published, please cite the journal article instead.
+All three Zenodo records belong to the same deposition series (concept DOI https://doi.org/10.5281/zenodo.24711014): version 1 (https://doi.org/10.5281/zenodo.24711015) is the original code-only GitHub archive of tag `v1.0` (commit `bbdb1fea44406778f190f645f9a92beb9aff4421`); version 2 (https://doi.org/10.5281/zenodo.24738206) adds the cleaned data archive; version 3 (https://doi.org/10.5281/zenodo.24961506) is the submission-ready snapshot of commit `254504e7408f6b2124af205a1771756c54d4632e` (tag `v2.0`), containing the corrected structural-contact outputs, the figure-generation script, the submission figures and the formatted manuscripts. Once the associated manuscript is published, please cite the journal article instead.
 
 ## 11. License and reuse
 
-This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/>. The scripts, configuration and derived result tables are provided to support academic reproduction of the analyses reported in the associated manuscript. You may share and adapt the material for any purpose, including commercial use, provided you give appropriate credit, provide a link to the license and indicate whether changes were made. The Zenodo v1 and v2 depositions carry the same CC BY 4.0 license.
+This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0), <https://creativecommons.org/licenses/by/4.0/>. The scripts, configuration and derived result tables are provided to support academic reproduction of the analyses reported in the associated manuscript. You may share and adapt the material for any purpose, including commercial use, provided you give appropriate credit, provide a link to the license and indicate whether changes were made. All Zenodo depositions in this series carry the same CC BY 4.0 license.
