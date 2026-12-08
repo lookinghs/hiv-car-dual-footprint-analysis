@@ -148,7 +148,7 @@ If you use the cleaned alignment or per-sequence accession list, please also cit
 
 > Liu X, Ruan G, Cong Y, Wang H. (2026). Cleaned gp160 alignment and per-sequence accession list for a dual-target HIV-1 CAR cross-subtype in-silico analysis. Zenodo. https://doi.org/10.5281/zenodo.24738206
 
-The archived v1.0 snapshot corresponds to commit `bbdb1fea44406778f190f645f9a92beb9aff4421` (tag `v1.0`); the v2 record is a new version of that deposition containing the data archive. Once the associated manuscript is published, please cite the journal article instead.
+The original code archive (Zenodo v1) corresponds to tag `v1.0` (commit `bbdb1fea44406778f190f645f9a92beb9aff4421`), and the v2 record is a new version of that deposition containing the data archive. The current submission-ready snapshot, which includes the corrected structural-contact outputs, the figure-generation script and the formatted manuscripts, corresponds to commit `254504e7408f6b2124af205a1771756c54d4632e` (tag `v2.0`). Once the associated manuscript is published, please cite the journal article instead.
 
 ## 11. License and reuse
 
