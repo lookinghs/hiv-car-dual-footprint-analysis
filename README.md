@@ -142,13 +142,13 @@ DMS pseudocount sensitivity: rerunning `08_prepare_dms.py --epsilon 1e-4/1e-8` a
 
 If you use the scripts, result tables or figures in this repository, please cite the archived code release:
 
-> Liu X, Ruan G, Cong Y, Wang H. (2026). HIV CAR dual-footprint analysis: submission-ready code, data and figures (v2.0). Zenodo. https://doi.org/10.5281/zenodo.24961506
+> Liu X, Wang H. (2026). HIV CAR dual-footprint analysis: submission-ready code, data and figures (v2.1). Zenodo. https://doi.org/10.5281/zenodo.24992500
 
 If you use the cleaned alignment or per-sequence accession list, please also cite the version-2 data archive:
 
 > Liu X, Ruan G, Cong Y, Wang H. (2026). Cleaned gp160 alignment and per-sequence accession list for a dual-target HIV-1 CAR cross-subtype in-silico analysis. Zenodo. https://doi.org/10.5281/zenodo.24738206
 
-All three Zenodo records belong to the same deposition series (concept DOI https://doi.org/10.5281/zenodo.24711014): version 1 (https://doi.org/10.5281/zenodo.24711015) is the original code-only GitHub archive of tag `v1.0` (commit `bbdb1fea44406778f190f645f9a92beb9aff4421`); version 2 (https://doi.org/10.5281/zenodo.24738206) adds the cleaned data archive; version 3 (https://doi.org/10.5281/zenodo.24961506) is the submission-ready snapshot of commit `254504e7408f6b2124af205a1771756c54d4632e` (tag `v2.0`), containing the corrected structural-contact outputs, the figure-generation script, the submission figures and the formatted manuscripts. Once the associated manuscript is published, please cite the journal article instead.
+All four Zenodo records belong to the same deposition series (concept DOI https://doi.org/10.5281/zenodo.24711014): version 1 (https://doi.org/10.5281/zenodo.24711015) is the original code-only GitHub archive of tag `v1.0` (commit `bbdb1fea44406778f190f645f9a92beb9aff4421`); version 2 (https://doi.org/10.5281/zenodo.24738206) adds the cleaned data archive; version 3 (https://doi.org/10.5281/zenodo.24961506) is the submission-ready snapshot of commit `254504e7408f6b2124af205a1771756c54d4632e` (tag `v2.0`), containing the corrected structural-contact outputs, the figure-generation script, the submission figures and the formatted manuscripts; version 4 (https://doi.org/10.5281/zenodo.24992500) is v2.1, which revises only the author list (Xinchao Liu and Huanling Wang) and corresponding-author details, and adds the wet-lab protocol. Once the associated manuscript is published, please cite the journal article instead.
 
 ## 11. License and reuse
 

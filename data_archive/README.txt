@@ -5,7 +5,8 @@ Associated manuscript
   "Exploratory in-silico assessment of conservation, N-glycosylation variation,
    and genetic accessibility of the CD4i and CD4-binding-site footprints of a
    dual-target HIV-1 CAR across five subtypes"
-  Authors: Xinchao Liu, Guiren Ruan, Yang Cong, Huanling Wang
+  Authors: Xinchao Liu, Huanling Wang
+  (manuscript author list updated 2026-12-09; Guiren Ruan and Yang Cong removed)
   Code: https://github.com/lookinghs/hiv-car-dual-footprint-analysis (tag v1.0)
   Zenodo archive v1 (code): https://doi.org/10.5281/zenodo.24711015
   Zenodo archive v2 (this data package): https://doi.org/10.5281/zenodo.24738206
@@ -50,6 +51,11 @@ Published Zenodo deposition metadata (version 2; published 2026-12-02)
          variation, and genetic accessibility of the CD4i and CD4-binding-site
          footprints of a dual-target HIV-1 CAR across five subtypes"
   Creators: Liu Xinchao; Ruan Guiren; Cong Yang; Wang Huanling
+  NOTE (2026-12-09): the four names above are the creators recorded in the
+  ALREADY-PUBLISHED Zenodo v2 deposition (DOI 24738206). Published Zenodo
+  metadata cannot be changed in place; the two removed manuscript authors
+  remain listed here because this is the verbatim record metadata. To change
+  them, a new Zenodo version would have to be created (requires a token).
   Description: Quality-controlled HIV-1 gp160 protein alignment (5,838 viral
          sequences plus HXB2 reference) and per-sequence accession list from
          the 2025 LANL filtered ENV alignment, supporting cross-subtype
